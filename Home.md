@@ -7,7 +7,7 @@ Yes. [See here.](https://twitter.com/ywoo_dev/status/629687548361601024)
 ### Can you implement *x* feature?
 Maybe. I definitely am open to ideas and you are welcome to contact me, but keep in mind that I'm not prepared to implement any features that can make decisions for you.
 
-### Requirements and Download
+### Requirements and Download 
 
 The requirements for HDT-Voice are as follows:
 - [HDT-Voice plugin (download here)](https://github.com/topher-au/HDT-Voice/releases/latest)
